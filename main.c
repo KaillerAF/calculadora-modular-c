@@ -7,7 +7,7 @@
 #include "potencia.h"
 
 int main() {
-    int a = 12;
+    int a = 10;
     int b = 3;
     
     printf("=== Calculadora Modular ===\n\n");

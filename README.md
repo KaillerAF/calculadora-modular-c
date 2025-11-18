@@ -9,14 +9,23 @@ Demonstração de compilação separada em C com múltiplos módulos aritmético
 
 ## Estrutura do Projeto
 ├── main.c # Programa principal
+
 ├── soma.c/.h # Função soma
+
 ├── subtrai.c/.h # Função subtrai
+
 ├── multiplicacao.c/.h # Função multiplicação
+
 ├── divisao.c/.h # Função divisão inteira
+
 ├── modulo.c/.h # Função módulo (resto)
+
 ├── potencia.c/.h # Função potência
+
 ├── Makefile # Regras de compilação
+
 ├── .gitignore # Ignora artefatos de build
+
 └── README.md # Guia do projeto
 
 ## Como Compilar
@@ -28,15 +37,21 @@ Isso compila cada `.c` em um `.o` e depois gera o executável `main`.
 make run
 
 Saída esperada:
+
 === Calculadora Modular ===
 
 Operandos: a = 10, b = 3
 
 Soma: 10 + 3 = 13
+
 Subtração: 10 - 3 = 7
+
 Multiplicação: 10 * 3 = 30
+
 Divisão: 10 / 3 = 3
+
 Módulo: 10 % 3 = 1
+
 Potência: 10 ^ 3 = 1000
 
 ## Como Limpar
@@ -66,11 +81,6 @@ O `Makefile` inclui:
 - **Compilação incremental**: apenas arquivos modificados são recompilados
 - **Alvos especiais**: `.PHONY` para `all`, `clean` e `run`
 
-## Testando Recompilação Parcial
-1. Compile o projeto: `make`
-2. Modifique apenas `multiplicacao.c`
-3. Execute `make` novamente
-4. Observe que apenas `multiplicacao.o` e `main` são recompilados
 
 ## Publicando no GitHub
 1. Execute `git init` dentro desta pasta.
@@ -85,5 +95,6 @@ O `Makefile` inclui:
 - Disciplina de Compiladores - 2025
 
 ## Autor
-Seu Nome Otávio Alvarez Flores - 162554
-Dupla: Nome do Colega Guilherme Estrella Rodrigues - 164391
+Otávio Alvarez Flores - 162554
+
+Dupla: Guilherme Estrella Rodrigues - 164391
